@@ -3,17 +3,21 @@ package model;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+import exceptions.TextExceptions;
+
+import java.time.format.DateTimeFormatter;
+
 public class Comment {
     private final String id;
 private final String text;
 private final String timestamp;
 
-public Comment(String text) throws Exception {
+
+public Comment(String text) throws TextExceptions {
     this(UUID.randomUUID().toString(), text, LocalDateTime.now().format(FORMATTER));
 }
-
 public Comment(String id, String text, String timestamp) throws Exception {
-    textRules.validate(text);
+    Post.textRules(text);
     this.id = id;
     this.text = text;
     this.timestamp = timestamp;

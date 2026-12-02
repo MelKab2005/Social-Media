@@ -1,5 +1,5 @@
 package model;
-import java.util.ArrayList;
+//import java.util.ArrayList;
 
 import exceptions.TextExceptions;
 
@@ -7,7 +7,7 @@ public class Post {
     private String text;
     private int likes;
     private String publishId;
-    private ArrayList<Comment> comments = new ArrayList<>();
+    //private ArrayList<Comment> comments = new ArrayList<>();
 
 public Post(String text, int likes, String publishId) throws TextExceptions{
     textRules(text);
